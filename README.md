@@ -2,6 +2,8 @@
 
 Play Elden Ring with [Seamless Co-op](https://www.nexusmods.com/eldenring/mods/510) together with up to two friends, without the Steam client. Exchange a code once, then just press Play. Works on Windows and Linux, including Asahi Linux.
 
+It is a launcher for the original Seamless Co-op, not a fork or a new version of it.
+
 ## Install
 
 Open a terminal **in the game's `Game` folder**, the one with `eldenring.exe`, and run one line. It installs the newest release, and running it again updates it.
@@ -38,6 +40,8 @@ Anyone can leave and come back while the others keep playing. Once the game runs
 ## What it changes
 
 Your normal game is not changed. The first start creates a separate co-op copy in `Game-ERSC`, next to the `Game` folder. The large files are shared, so it needs little space on NTFS drives and on Linux file systems such as Btrfs. It also downloads Seamless Co-op and GBE fork from their authors.
+
+The co-op copy uses GBE fork's `steam_api64.dll` in place of the game's own. The file in your `Game` folder is never replaced, so there is nothing to restore after playing. Start the game the way you always did to play without co-op. Deleting `Game-ERSC` removes GBE's file too.
 
 ## Windows
 
