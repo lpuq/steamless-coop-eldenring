@@ -14,7 +14,7 @@ use crate::events::{Event, Log};
 use crate::room::{self, Room};
 use crate::setup::{self, Settings};
 
-pub const RELEASE: &str = "2.0.3-R6";
+pub const RELEASE: &str = "2.0.3-R6.1";
 
 #[derive(Serialize, Deserialize, Clone)]
 pub struct Plan {
