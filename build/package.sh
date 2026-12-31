@@ -15,7 +15,7 @@ mkdir -p dist
 pack() { # name, target, program
     local dir=target/pack/$1 zip="$PWD/dist/Steamless-Coop-2.0.3-R6-$1.zip"
     rm -rf -- "$dir" "$zip"; mkdir -p "$dir/SteamlessCoop"
-    cp "target/$2/release/$3" "$dir/"; cp target/README.txt target/licenses.txt "$dir/SteamlessCoop/"
+    cp "target/$2/release/$3" "$dir/"; cp target/README.txt target/licenses.txt "$dir/SteamlessCoop/"; cp LICENSE "$dir/SteamlessCoop/LICENSE.txt"
     [[ $1 == Windows ]] && sed -i 's/$/\r/' "$dir"/SteamlessCoop/*.txt
     (cd "$dir" && zip -qr9 "$zip" .)
 }

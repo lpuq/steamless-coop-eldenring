@@ -3,7 +3,7 @@
     $ErrorActionPreference = 'Stop'
     $ProgressPreference = 'SilentlyContinue'
     [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
-    $from = if ($env:STEAMLESS_URL) { $env:STEAMLESS_URL } else { 'https://github.com/lpuq/steamless-coop/releases/latest/download' }
+    $from = if ($env:STEAMLESS_URL) { $env:STEAMLESS_URL } else { 'https://github.com/lpuq/steamless-coop-eldenring/releases/latest/download' }
 
     $here = (Get-Location).ProviderPath
     $game = @($here, (Join-Path $here 'Game'), "${env:ProgramFiles(x86)}\Steam\steamapps\common\ELDEN RING\Game") |

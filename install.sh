@@ -4,7 +4,7 @@
 set -euo pipefail
 
 main() {
-    local from=${STEAMLESS_URL:-https://github.com/lpuq/steamless-coop/releases/latest/download}
+    local from=${STEAMLESS_URL:-https://github.com/lpuq/steamless-coop-eldenring/releases/latest/download}
     local game="" dir system zip sum
     fail() { echo "$*" >&2; exit 1; }
 

@@ -9,16 +9,16 @@ Open a terminal **in the game's `Game` folder**, the one with `eldenring.exe`, a
 **Linux**
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/lpuq/steamless-coop/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/lpuq/steamless-coop-eldenring/main/install.sh | bash
 ```
 
 **Windows** (PowerShell)
 
 ```powershell
-irm https://raw.githubusercontent.com/lpuq/steamless-coop/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/lpuq/steamless-coop-eldenring/main/install.ps1 | iex
 ```
 
-**By hand:** download the ZIP for your system from the [newest release](https://github.com/lpuq/steamless-coop/releases/latest) and extract it into the `Game` folder.
+**By hand:** download the ZIP for your system from the [newest release](https://github.com/lpuq/steamless-coop-eldenring/releases/latest) and extract it into the `Game` folder.
 
 ## Play
 
@@ -106,6 +106,10 @@ Traffic between players is encrypted. It goes directly between your PCs if possi
 Both are downloaded from their authors and are not part of this project's files. Seamless Co-op's program files are not modified. Only the password in its settings file is filled in for you.
 
 This is an independent tool, not made or endorsed by them. Players using normal Seamless Co-op through Steam can't join, and you can't join them.
+
+## License
+
+Copyright (C) 2026 lpuq. Steamless Co-op is free software under the [GNU General Public License, version 3](https://www.gnu.org/licenses/gpl-3.0.html). It comes without any warranty. The source code is at [GitHub](https://github.com/lpuq/steamless-coop-eldenring). Seamless Co-op, GBE fork and Elden Ring are not covered by this license.
 
 ## Build
 
