@@ -1,0 +1,7 @@
+# Everything needed to build the Windows and Linux launchers. Nothing is installed on the host.
+FROM registry.fedoraproject.org/fedora:44
+RUN dnf -y install --setopt=install_weak_deps=False gcc mingw64-gcc mingw64-winpthreads-static python3-pip rustup zip file && dnf clean all
+RUN pip install --no-cache-dir ziglang==0.15.1 cargo-zigbuild
+ENV RUSTUP_HOME=/opt/rustup PATH=/opt/cargo/bin:/usr/bin:/usr/sbin:/usr/local/bin
+RUN CARGO_HOME=/opt/cargo rustup-init -y --profile minimal -c rustfmt -c clippy \
+    -t x86_64-pc-windows-gnu -t x86_64-unknown-linux-gnu -t aarch64-unknown-linux-gnu
